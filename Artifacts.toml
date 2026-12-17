@@ -1,0 +1,122 @@
+[[Vulkan_ValidationLayers]]
+arch = "aarch64"
+git-tree-sha1 = "75f0a656f2855ff86f080696f8ad9d832c54d1d8"
+os = "macos"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "dd17415acf8285ca2373c3e69062cb2a4d53e80447788162eff1845d4786db3b"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-apple-darwin.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5cdd8adf79c27d54dfc7c6e7a5bfde783890ccff"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "588af69df5cd85ab70296cedc677a92f0156f1ef3aa73585db687f7d71ba3be5"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-linux-gnu-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "aarch64"
+git-tree-sha1 = "76d0fdeb1f650057fcf381151e978d5bd6fd799a"
+os = "freebsd"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "138f1bebe54a53131fdd0dd4337c00ebac92e927e83b96dfa90c36e447b59379"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-unknown-freebsd.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "armv6l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f8bcc76ae98a212b0d8064311c2a6d4501ef5fb5"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "83b9e2157d8fd3662e63b40d338229f0e2021323b6f084f949f3da57496c05fd"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.armv6l-linux-gnueabihf-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d3a6c81c2eb4c4b20b69e67f6c6857bbadb18853"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "23630ebb15c586ba9928e5fb81337e89067cfcb4624f2eaf06092421ad6ce14f"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.armv7l-linux-gnueabihf-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d1712d4a8a83042564c3f7ae5958309512df1e78"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "59d2498f4111cbce4881ce98c765d2cbcc204fc63418c3e7c4c5769a61466517"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.i686-linux-gnu-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "787a42e4878e5a2271f4ee60beb1b20680e41c83"
+os = "windows"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "65d7f4fc898438e237cd484458f7402624fbf8e92708e83e5671e87eea6044e5"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.i686-w64-mingw32-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a40378a6a2a368b9c58cdbfea450bafd47acb9c1"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "4261c9530bc56a4ddedbad4cdb44337ce2b60529528d903770ba6adf0c49d42b"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "e3f6cd1fbe2d4886238700b09133675d25734a5a"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "617970d9c93bef0f0b90fb39774d1aed357b90962361f565e9da9ca2fd0c3bb3"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.riscv64-linux-gnu-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "x86_64"
+git-tree-sha1 = "c6e7e50c4accc15bffb75c3ce57f1524fadb7856"
+os = "macos"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "a358d1271f3d91c863cf1519c1e6469a4dfe2d4bf1b61987e22aa60195a8d474"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-apple-darwin.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0cedab0d5499fcf116ffe1f143d0dcb2b7977aa5"
+libc = "glibc"
+os = "linux"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "c5344f4260314ca01aaff74c1f8feb8ac001bd86982db14640757cdc0e422bb4"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-linux-gnu-cxx11.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "x86_64"
+git-tree-sha1 = "d2bf742f85d18a3acd3b29c5487a1c43ffaa182c"
+os = "freebsd"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "f8ef1924d4ef9547bf465dc6945c5bacd68f2e084918d3caf2ae8df845d01629"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-unknown-freebsd.tar.gz"
+[[Vulkan_ValidationLayers]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7fb48d1fb2252de7c5abefc58b63c6627b048f7d"
+os = "windows"
+
+    [[Vulkan_ValidationLayers.download]]
+    sha256 = "58070b7e906ff55d38ea9e9beb8faaccb1cd87b4cae68c61909c293764a6ac86"
+    url = "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-w64-mingw32-cxx11.tar.gz"
